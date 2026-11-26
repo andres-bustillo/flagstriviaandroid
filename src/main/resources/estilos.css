@@ -1,0 +1,12 @@
+.root {
+    -fx-background-color: lightblue;
+}
+.label{
+    -fx-font-size:30;
+    -fx-text-fill:black;
+}
+.button{
+    -fx-background-radius: 50em;
+    -fx-font-size:60;
+    
+}

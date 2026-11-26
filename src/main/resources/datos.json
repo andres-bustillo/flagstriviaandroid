@@ -1,0 +1,1272 @@
+[
+  {
+    "nombre": "Andorra",
+    "bandera": "ad.png",
+    "capital": "Andorra la Vieja"
+  },
+  {
+    "nombre": "Emiratos Árabes Unidos",
+    "bandera": "ae.png",
+    "capital": "Abu Dabi"
+  },
+  {
+    "nombre": "Afganistán",
+    "bandera": "af.png",
+    "capital": "Kabul"
+  },
+  {
+    "nombre": "Antigua y Barbuda",
+    "bandera": "ag.png",
+    "capital": "Saint John's"
+  },
+  {
+    "nombre": "Anguila",
+    "bandera": "ai.png",
+    "capital": "El Valle"
+  },
+  {
+    "nombre": "Albania",
+    "bandera": "al.png",
+    "capital": "Tirana"
+  },
+  {
+    "nombre": "Armenia",
+    "bandera": "am.png",
+    "capital": "Ereván"
+  },
+  {
+    "nombre": "Angola",
+    "bandera": "ao.png",
+    "capital": "Luanda"
+  },
+  {
+    "nombre": "Antártida",
+    "bandera": "aq.png",
+    "capital": "No tiene"
+  },
+  {
+    "nombre": "Argentina",
+    "bandera": "ar.png",
+    "capital": "Buenos Aires"
+  },
+  {
+    "nombre": "Samoa Americana",
+    "bandera": "as.png",
+    "capital": "Pago Pago"
+  },
+  {
+    "nombre": "Austria",
+    "bandera": "at.png",
+    "capital": "Viena"
+  },
+  {
+    "nombre": "Australia",
+    "bandera": "au.png",
+    "capital": "Canberra"
+  },
+  {
+    "nombre": "Aruba",
+    "bandera": "aw.png",
+    "capital": "Oranjestad"
+  },
+  {
+    "nombre": "Islas Åland",
+    "bandera": "ax.png",
+    "capital": "Mariehamn"
+  },
+  {
+    "nombre": "Azerbaiyán",
+    "bandera": "az.png",
+    "capital": "Bakú"
+  },
+  {
+    "nombre": "Bosnia y Herzegovina",
+    "bandera": "ba.png",
+    "capital": "Sarajevo"
+  },
+  {
+    "nombre": "Barbados",
+    "bandera": "bb.png",
+    "capital": "Bridgetown"
+  },
+  {
+    "nombre": "Bangladés",
+    "bandera": "bd.png",
+    "capital": "Daca"
+  },
+  {
+    "nombre": "Bélgica",
+    "bandera": "be.png",
+    "capital": "Bruselas"
+  },
+  {
+    "nombre": "Burkina Faso",
+    "bandera": "bf.png",
+    "capital": "Uagadugú"
+  },
+  {
+    "nombre": "Bulgaria",
+    "bandera": "bg.png",
+    "capital": "Sofía"
+  },
+  {
+    "nombre": "Baréin",
+    "bandera": "bh.png",
+    "capital": "Manama"
+  },
+  {
+    "nombre": "Burundi",
+    "bandera": "bi.png",
+    "capital": "Guitega"
+  },
+  {
+    "nombre": "Benín",
+    "bandera": "bj.png",
+    "capital": "Porto Novo"
+  },
+  {
+    "nombre": "San Bartolomé",
+    "bandera": "bl.png",
+    "capital": "Gustavia"
+  },
+  {
+    "nombre": "Bermudas",
+    "bandera": "bm.png",
+    "capital": "Hamilton"
+  },
+  {
+    "nombre": "Brunéi",
+    "bandera": "bn.png",
+    "capital": "Bandar Seri Begawan"
+  },
+  {
+    "nombre": "Bolivia",
+    "bandera": "bo.png",
+    "capital": "Sucre"
+  },
+  {
+    "nombre": "Caribe Neerlandés",
+    "bandera": "bq.png",
+    "capital": "Kralendijk"
+  },
+  {
+    "nombre": "Brasil",
+    "bandera": "br.png",
+    "capital": "Brasilia"
+  },
+  {
+    "nombre": "Bahamas",
+    "bandera": "bs.png",
+    "capital": "Nasáu"
+  },
+  {
+    "nombre": "Bután",
+    "bandera": "bt.png",
+    "capital": "Timbu"
+  },
+  {
+    "nombre": "Isla Bouvet",
+    "bandera": "bv.png",
+    "capital": "No tiene"
+  },
+  {
+    "nombre": "Botsuana",
+    "bandera": "bw.png",
+    "capital": "Gaborone"
+  },
+  {
+    "nombre": "Bielorrusia",
+    "bandera": "by.png",
+    "capital": "Minsk"
+  },
+  {
+    "nombre": "Belice",
+    "bandera": "bz.png",
+    "capital": "Belmopán"
+  },
+  {
+    "nombre": "Canadá",
+    "bandera": "ca.png",
+    "capital": "Ottawa"
+  },
+  {
+    "nombre": "Islas Cocos",
+    "bandera": "cc.png",
+    "capital": "West Island"
+  },
+  {
+    "nombre": "R.D. del Congo",
+    "bandera": "cd.png",
+    "capital": "Kinsasa"
+  },
+  {
+    "nombre": "República Centroafricana",
+    "bandera": "cf.png",
+    "capital": "Bangui"
+  },
+  {
+    "nombre": "Congo",
+    "bandera": "cg.png",
+    "capital": "Brazzaville"
+  },
+  {
+    "nombre": "Suiza",
+    "bandera": "ch.png",
+    "capital": "Berna"
+  },
+  {
+    "nombre": "Costa de Marfil",
+    "bandera": "ci.png",
+    "capital": "Yamusukro"
+  },
+  {
+    "nombre": "Islas Cook",
+    "bandera": "ck.png",
+    "capital": "Avarua"
+  },
+  {
+    "nombre": "Chile",
+    "bandera": "cl.png",
+    "capital": "Santiago"
+  },
+  {
+    "nombre": "Camerún",
+    "bandera": "cm.png",
+    "capital": "Yaundé"
+  },
+  {
+    "nombre": "China",
+    "bandera": "cn.png",
+    "capital": "Pekín"
+  },
+  {
+    "nombre": "Colombia",
+    "bandera": "co.png",
+    "capital": "Bogotá"
+  },
+  {
+    "nombre": "Costa Rica",
+    "bandera": "cr.png",
+    "capital": "San José"
+  },
+  {
+    "nombre": "Cuba",
+    "bandera": "cu.png",
+    "capital": "La Habana"
+  },
+  {
+    "nombre": "Cabo Verde",
+    "bandera": "cv.png",
+    "capital": "Praia"
+  },
+  {
+    "nombre": "Curazao",
+    "bandera": "cw.png",
+    "capital": "Willemstad"
+  },
+  {
+    "nombre": "Isla de Navidad",
+    "bandera": "cx.png",
+    "capital": "Flying Fish Cove"
+  },
+  {
+    "nombre": "Chipre",
+    "bandera": "cy.png",
+    "capital": "Nicosia"
+  },
+  {
+    "nombre": "República Checa",
+    "bandera": "cz.png",
+    "capital": "Praga"
+  },
+  {
+    "nombre": "Alemania",
+    "bandera": "de.png",
+    "capital": "Berlín"
+  },
+  {
+    "nombre": "Yibuti",
+    "bandera": "dj.png",
+    "capital": "Yibuti"
+  },
+  {
+    "nombre": "Dinamarca",
+    "bandera": "dk.png",
+    "capital": "Copenhague"
+  },
+  {
+    "nombre": "Dominica",
+    "bandera": "dm.png",
+    "capital": "Roseau"
+  },
+  {
+    "nombre": "República Dominicana",
+    "bandera": "do.png",
+    "capital": "Santo Domingo"
+  },
+  {
+    "nombre": "Argelia",
+    "bandera": "dz.png",
+    "capital": "Argel"
+  },
+  {
+    "nombre": "Ecuador",
+    "bandera": "ec.png",
+    "capital": "Quito"
+  },
+  {
+    "nombre": "Estonia",
+    "bandera": "ee.png",
+    "capital": "Tallin"
+  },
+  {
+    "nombre": "Egipto",
+    "bandera": "eg.png",
+    "capital": "El Cairo"
+  },
+  {
+    "nombre": "Sahara Occidental",
+    "bandera": "eh.png",
+    "capital": "El Aaiún"
+  },
+  {
+    "nombre": "Eritrea",
+    "bandera": "er.png",
+    "capital": "Asmara"
+  },
+  {
+    "nombre": "España",
+    "bandera": "es.png",
+    "capital": "Madrid"
+  },
+  {
+    "nombre": "Etiopía",
+    "bandera": "et.png",
+    "capital": "Adís Abeba"
+  },
+  {
+    "nombre": "Finlandia",
+    "bandera": "fi.png",
+    "capital": "Helsinki"
+  },
+  {
+    "nombre": "Fiyi",
+    "bandera": "fj.png",
+    "capital": "Suva"
+  },
+  {
+    "nombre": "Islas Malvinas",
+    "bandera": "fk.png",
+    "capital": "Stanley"
+  },
+  {
+    "nombre": "Micronesia",
+    "bandera": "fm.png",
+    "capital": "Palikir"
+  },
+  {
+    "nombre": "Islas Feroe",
+    "bandera": "fo.png",
+    "capital": "Tórshavn"
+  },
+  {
+    "nombre": "Francia",
+    "bandera": "fr.png",
+    "capital": "París"
+  },
+  {
+    "nombre": "Gabón",
+    "bandera": "ga.png",
+    "capital": "Libreville"
+  },
+  {
+    "nombre": "Reino Unido",
+    "bandera": "gb.png",
+    "capital": "Londres"
+  },
+  {
+    "nombre": "Inglaterra",
+    "bandera": "gb-eng.png",
+    "capital": "Londres"
+  },
+  {
+    "nombre": "Irlanda del Norte",
+    "bandera": "gb-nir.png",
+    "capital": "Belfast"
+  },
+  {
+    "nombre": "Escocia",
+    "bandera": "gb-sct.png",
+    "capital": "Edimburgo"
+  },
+  {
+    "nombre": "Gales",
+    "bandera": "gb-wls.png",
+    "capital": "Cardiff"
+  },
+  {
+    "nombre": "Granada",
+    "bandera": "gd.png",
+    "capital": "Saint George's"
+  },
+  {
+    "nombre": "Georgia",
+    "bandera": "ge.png",
+    "capital": "Tiflis"
+  },
+  {
+    "nombre": "Guayana Francesa",
+    "bandera": "gf.png",
+    "capital": "Cayena"
+  },
+  {
+    "nombre": "Guernsey",
+    "bandera": "gg.png",
+    "capital": "Saint Peter Port"
+  },
+  {
+    "nombre": "Ghana",
+    "bandera": "gh.png",
+    "capital": "Acra"
+  },
+  {
+    "nombre": "Gibraltar",
+    "bandera": "gi.png",
+    "capital": "Gibraltar"
+  },
+  {
+    "nombre": "Groenlandia",
+    "bandera": "gl.png",
+    "capital": "Nuuk"
+  },
+  {
+    "nombre": "Gambia",
+    "bandera": "gm.png",
+    "capital": "Banjul"
+  },
+  {
+    "nombre": "Guinea",
+    "bandera": "gn.png",
+    "capital": "Conakri"
+  },
+  {
+    "nombre": "Guadalupe",
+    "bandera": "gp.png",
+    "capital": "Basse-Terre"
+  },
+  {
+    "nombre": "Guinea Ecuatorial",
+    "bandera": "gq.png",
+    "capital": "Malabo"
+  },
+  {
+    "nombre": "Grecia",
+    "bandera": "gr.png",
+    "capital": "Atenas"
+  },
+  {
+    "nombre": "Islas Georgias del Sur",
+    "bandera": "gs.png",
+    "capital": "King Edward Point"
+  },
+  {
+    "nombre": "Guatemala",
+    "bandera": "gt.png",
+    "capital": "Ciudad de Guatemala"
+  },
+  {
+    "nombre": "Guam",
+    "bandera": "gu.png",
+    "capital": "Agaña"
+  },
+  {
+    "nombre": "Guinea-Bisáu",
+    "bandera": "gw.png",
+    "capital": "Bisáu"
+  },
+  {
+    "nombre": "Guyana",
+    "bandera": "gy.png",
+    "capital": "Georgetown"
+  },
+  {
+    "nombre": "Hong Kong",
+    "bandera": "hk.png",
+    "capital": "No tiene"
+  },
+  {
+    "nombre": "Islas Heard y McDonald",
+    "bandera": "hm.png",
+    "capital": "No tiene"
+  },
+  {
+    "nombre": "Honduras",
+    "bandera": "hn.png",
+    "capital": "Tegucigalpa"
+  },
+  {
+    "nombre": "Croacia",
+    "bandera": "hr.png",
+    "capital": "Zagreb"
+  },
+  {
+    "nombre": "Haití",
+    "bandera": "ht.png",
+    "capital": "Puerto Príncipe"
+  },
+  {
+    "nombre": "Hungría",
+    "bandera": "hu.png",
+    "capital": "Budapest"
+  },
+  {
+    "nombre": "Indonesia",
+    "bandera": "id.png",
+    "capital": "Yakarta"
+  },
+  {
+    "nombre": "Irlanda",
+    "bandera": "ie.png",
+    "capital": "Dublín"
+  },
+  {
+    "nombre": "Israel",
+    "bandera": "il.png",
+    "capital": "Jerusalén"
+  },
+  {
+    "nombre": "Isla de Man",
+    "bandera": "im.png",
+    "capital": "Douglas"
+  },
+  {
+    "nombre": "India",
+    "bandera": "in.png",
+    "capital": "Nueva Delhi"
+  },
+  {
+    "nombre": "Territorio Británico del Océano Índico",
+    "bandera": "io.png",
+    "capital": "Camp Justice"
+  },
+  {
+    "nombre": "Irak",
+    "bandera": "iq.png",
+    "capital": "Bagdad"
+  },
+  {
+    "nombre": "Irán",
+    "bandera": "ir.png",
+    "capital": "Teherán"
+  },
+  {
+    "nombre": "Islandia",
+    "bandera": "is.png",
+    "capital": "Reikiavik"
+  },
+  {
+    "nombre": "Italia",
+    "bandera": "it.png",
+    "capital": "Roma"
+  },
+  {
+    "nombre": "Jersey",
+    "bandera": "je.png",
+    "capital": "Saint Helier"
+  },
+  {
+    "nombre": "Jamaica",
+    "bandera": "jm.png",
+    "capital": "Kingston"
+  },
+  {
+    "nombre": "Jordania",
+    "bandera": "jo.png",
+    "capital": "Amán"
+  },
+  {
+    "nombre": "Japón",
+    "bandera": "jp.png",
+    "capital": "Tokio"
+  },
+  {
+    "nombre": "Kenia",
+    "bandera": "ke.png",
+    "capital": "Nairobi"
+  },
+  {
+    "nombre": "Kirguistán",
+    "bandera": "kg.png",
+    "capital": "Biskek"
+  },
+  {
+    "nombre": "Camboya",
+    "bandera": "kh.png",
+    "capital": "Nom Pen"
+  },
+  {
+    "nombre": "Kiribati",
+    "bandera": "ki.png",
+    "capital": "Tarawa Sur"
+  },
+  {
+    "nombre": "Comoras",
+    "bandera": "km.png",
+    "capital": "Moroni"
+  },
+  {
+    "nombre": "San Cristóbal y Nieves",
+    "bandera": "kn.png",
+    "capital": "Basseterre"
+  },
+  {
+    "nombre": "Corea del Norte",
+    "bandera": "kp.png",
+    "capital": "Pionyang"
+  },
+  {
+    "nombre": "Corea del Sur",
+    "bandera": "kr.png",
+    "capital": "Seúl"
+  },
+  {
+    "nombre": "Kuwait",
+    "bandera": "kw.png",
+    "capital": "Ciudad de Kuwait"
+  },
+  {
+    "nombre": "Islas Caimán",
+    "bandera": "ky.png",
+    "capital": "George Town"
+  },
+  {
+    "nombre": "Kazajistán",
+    "bandera": "kz.png",
+    "capital": "Astaná"
+  },
+  {
+    "nombre": "Laos",
+    "bandera": "la.png",
+    "capital": "Vientián"
+  },
+  {
+    "nombre": "Líbano",
+    "bandera": "lb.png",
+    "capital": "Beirut"
+  },
+  {
+    "nombre": "Santa Lucía",
+    "bandera": "lc.png",
+    "capital": "Castries"
+  },
+  {
+    "nombre": "Liechtenstein",
+    "bandera": "li.png",
+    "capital": "Vaduz"
+  },
+  {
+    "nombre": "Sri Lanka",
+    "bandera": "lk.png",
+    "capital": "Sri Jayawardenapura Kotte"
+  },
+  {
+    "nombre": "Liberia",
+    "bandera": "lr.png",
+    "capital": "Monrovia"
+  },
+  {
+    "nombre": "Lesoto",
+    "bandera": "ls.png",
+    "capital": "Maseru"
+  },
+  {
+    "nombre": "Lituania",
+    "bandera": "lt.png",
+    "capital": "Vilna"
+  },
+  {
+    "nombre": "Luxemburgo",
+    "bandera": "lu.png",
+    "capital": "Luxemburgo"
+  },
+  {
+    "nombre": "Letonia",
+    "bandera": "lv.png",
+    "capital": "Riga"
+  },
+  {
+    "nombre": "Libia",
+    "bandera": "ly.png",
+    "capital": "Trípoli"
+  },
+  {
+    "nombre": "Marruecos",
+    "bandera": "ma.png",
+    "capital": "Rabat"
+  },
+  {
+    "nombre": "Mónaco",
+    "bandera": "mc.png",
+    "capital": "Mónaco"
+  },
+  {
+    "nombre": "Moldavia",
+    "bandera": "md.png",
+    "capital": "Chisináu"
+  },
+  {
+    "nombre": "Montenegro",
+    "bandera": "me.png",
+    "capital": "Podgorica"
+  },
+  {
+    "nombre": "San Martín (Francia)",
+    "bandera": "mf.png",
+    "capital": "Marigot"
+  },
+  {
+    "nombre": "Madagascar",
+    "bandera": "mg.png",
+    "capital": "Antananarivo"
+  },
+  {
+    "nombre": "Islas Marshall",
+    "bandera": "mh.png",
+    "capital": "Majuro"
+  },
+  {
+    "nombre": "Macedonia del Norte",
+    "bandera": "mk.png",
+    "capital": "Skopie"
+  },
+  {
+    "nombre": "Malí",
+    "bandera": "ml.png",
+    "capital": "Bamako"
+  },
+  {
+    "nombre": "Birmania",
+    "bandera": "mm.png",
+    "capital": "Naipyidó"
+  },
+  {
+    "nombre": "Mongolia",
+    "bandera": "mn.png",
+    "capital": "Ulán Bator"
+  },
+  {
+    "nombre": "Macao",
+    "bandera": "mo.png",
+    "capital": "No tiene"
+  },
+  {
+    "nombre": "Islas Marianas del Norte",
+    "bandera": "mp.png",
+    "capital": "Saipán"
+  },
+  {
+    "nombre": "Martinica",
+    "bandera": "mq.png",
+    "capital": "Fort-de-France"
+  },
+  {
+    "nombre": "Mauritania",
+    "bandera": "mr.png",
+    "capital": "Nuakchot"
+  },
+  {
+    "nombre": "Montserrat",
+    "bandera": "ms.png",
+    "capital": "Plymouth"
+  },
+  {
+    "nombre": "Malta",
+    "bandera": "mt.png",
+    "capital": "La Valeta"
+  },
+  {
+    "nombre": "Mauricio",
+    "bandera": "mu.png",
+    "capital": "Port Louis"
+  },
+  {
+    "nombre": "Maldivas",
+    "bandera": "mv.png",
+    "capital": "Malé"
+  },
+  {
+    "nombre": "Malaui",
+    "bandera": "mw.png",
+    "capital": "Lilongüe"
+  },
+  {
+    "nombre": "México",
+    "bandera": "mx.png",
+    "capital": "Ciudad de México"
+  },
+  {
+    "nombre": "Malasia",
+    "bandera": "my.png",
+    "capital": "Kuala Lumpur"
+  },
+  {
+    "nombre": "Mozambique",
+    "bandera": "mz.png",
+    "capital": "Maputo"
+  },
+  {
+    "nombre": "Namibia",
+    "bandera": "na.png",
+    "capital": "Windhoek"
+  },
+  {
+    "nombre": "Nueva Caledonia",
+    "bandera": "nc.png",
+    "capital": "Numea"
+  },
+  {
+    "nombre": "Níger",
+    "bandera": "ne.png",
+    "capital": "Niamey"
+  },
+  {
+    "nombre": "Isla Norfolk",
+    "bandera": "nf.png",
+    "capital": "Kingston"
+  },
+  {
+    "nombre": "Nigeria",
+    "bandera": "ng.png",
+    "capital": "Abuya"
+  },
+  {
+    "nombre": "Nicaragua",
+    "bandera": "ni.png",
+    "capital": "Managua"
+  },
+  {
+    "nombre": "Países Bajos",
+    "bandera": "nl.png",
+    "capital": "Ámsterdam"
+  },
+  {
+    "nombre": "Noruega",
+    "bandera": "no.png",
+    "capital": "Oslo"
+  },
+  {
+    "nombre": "Nepal",
+    "bandera": "np.png",
+    "capital": "Katmandú"
+  },
+  {
+    "nombre": "Nauru",
+    "bandera": "nr.png",
+    "capital": "Yaren"
+  },
+  {
+    "nombre": "Niue",
+    "bandera": "nu.png",
+    "capital": "Alofi"
+  },
+  {
+    "nombre": "Nueva Zelanda",
+    "bandera": "nz.png",
+    "capital": "Wellington"
+  },
+  {
+    "nombre": "Omán",
+    "bandera": "om.png",
+    "capital": "Mascate"
+  },
+  {
+    "nombre": "Panamá",
+    "bandera": "pa.png",
+    "capital": "Ciudad de Panamá"
+  },
+  {
+    "nombre": "Perú",
+    "bandera": "pe.png",
+    "capital": "Lima"
+  },
+  {
+    "nombre": "Polinesia Francesa",
+    "bandera": "pf.png",
+    "capital": "Papeete"
+  },
+  {
+    "nombre": "Papúa Nueva Guinea",
+    "bandera": "pg.png",
+    "capital": "Port Moresby"
+  },
+  {
+    "nombre": "Filipinas",
+    "bandera": "ph.png",
+    "capital": "Manila"
+  },
+  {
+    "nombre": "Pakistán",
+    "bandera": "pk.png",
+    "capital": "Islamabad"
+  },
+  {
+    "nombre": "Polonia",
+    "bandera": "pl.png",
+    "capital": "Varsovia"
+  },
+  {
+    "nombre": "San Pedro y Miquelón",
+    "bandera": "pm.png",
+    "capital": "San Pedro"
+  },
+  {
+    "nombre": "Islas Pitcairn",
+    "bandera": "pn.png",
+    "capital": "Adamstown"
+  },
+  {
+    "nombre": "Puerto Rico",
+    "bandera": "pr.png",
+    "capital": "San Juan"
+  },
+  {
+    "nombre": "Palestina",
+    "bandera": "ps.png",
+    "capital": "Jerusalén Este / Ramala"
+  },
+  {
+    "nombre": "Portugal",
+    "bandera": "pt.png",
+    "capital": "Lisboa"
+  },
+  {
+    "nombre": "Palaos",
+    "bandera": "pw.png",
+    "capital": "Ngerulmud"
+  },
+  {
+    "nombre": "Paraguay",
+    "bandera": "py.png",
+    "capital": "Asunción"
+  },
+  {
+    "nombre": "Catar",
+    "bandera": "qa.png",
+    "capital": "Doha"
+  },
+  {
+    "nombre": "Reunión",
+    "bandera": "re.png",
+    "capital": "Saint-Denis"
+  },
+  {
+    "nombre": "Rumania",
+    "bandera": "ro.png",
+    "capital": "Bucarest"
+  },
+  {
+    "nombre": "Serbia",
+    "bandera": "rs.png",
+    "capital": "Belgrado"
+  },
+  {
+    "nombre": "Rusia",
+    "bandera": "ru.png",
+    "capital": "Moscú"
+  },
+  {
+    "nombre": "Ruanda",
+    "bandera": "rw.png",
+    "capital": "Kigali"
+  },
+  {
+    "nombre": "Arabia Saudita",
+    "bandera": "sa.png",
+    "capital": "Riad"
+  },
+  {
+    "nombre": "Islas Salomón",
+    "bandera": "sb.png",
+    "capital": "Honiara"
+  },
+  {
+    "nombre": "Seychelles",
+    "bandera": "sc.png",
+    "capital": "Victoria"
+  },
+  {
+    "nombre": "Sudán",
+    "bandera": "sd.png",
+    "capital": "Jartum"
+  },
+  {
+    "nombre": "Suecia",
+    "bandera": "se.png",
+    "capital": "Estocolmo"
+  },
+  {
+    "nombre": "Singapur",
+    "bandera": "sg.png",
+    "capital": "Singapur"
+  },
+  {
+    "nombre": "Santa Elena",
+    "bandera": "sh.png",
+    "capital": "Jamestown"
+  },
+  {
+    "nombre": "Eslovenia",
+    "bandera": "si.png",
+    "capital": "Liubliana"
+  },
+  {
+    "nombre": "Svalbard y Jan Mayen",
+    "bandera": "sj.png",
+    "capital": "Longyearbyen"
+  },
+  {
+    "nombre": "Eslovaquia",
+    "bandera": "sk.png",
+    "capital": "Bratislava"
+  },
+  {
+    "nombre": "Sierra Leona",
+    "bandera": "sl.png",
+    "capital": "Freetown"
+  },
+  {
+    "nombre": "San Marino",
+    "bandera": "sm.png",
+    "capital": "San Marino"
+  },
+  {
+    "nombre": "Senegal",
+    "bandera": "sn.png",
+    "capital": "Dakar"
+  },
+  {
+    "nombre": "Somalia",
+    "bandera": "so.png",
+    "capital": "Mogadiscio"
+  },
+  {
+    "nombre": "Surinam",
+    "bandera": "sr.png",
+    "capital": "Paramaribo"
+  },
+  {
+    "nombre": "Sudán del Sur",
+    "bandera": "ss.png",
+    "capital": "Yuba"
+  },
+  {
+    "nombre": "Santo Tomé y Príncipe",
+    "bandera": "st.png",
+    "capital": "Santo Tomé"
+  },
+  {
+    "nombre": "El Salvador",
+    "bandera": "sv.png",
+    "capital": "San Salvador"
+  },
+  {
+    "nombre": "San Martín (Países Bajos)",
+    "bandera": "sx.png",
+    "capital": "Philipsburg"
+  },
+  {
+    "nombre": "Siria",
+    "bandera": "sy.png",
+    "capital": "Damasco"
+  },
+  {
+    "nombre": "Esuatini",
+    "bandera": "sz.png",
+    "capital": "Mbabane"
+  },
+  {
+    "nombre": "Islas Turcas y Caicos",
+    "bandera": "tc.png",
+    "capital": "Cockburn Town"
+  },
+  {
+    "nombre": "Chad",
+    "bandera": "td.png",
+    "capital": "Yamena"
+  },
+  {
+    "nombre": "Tierras Australes y Antárticas Francesas",
+    "bandera": "tf.png",
+    "capital": "No tiene"
+  },
+  {
+    "nombre": "Togo",
+    "bandera": "tg.png",
+    "capital": "Lomé"
+  },
+  {
+    "nombre": "Tailandia",
+    "bandera": "th.png",
+    "capital": "Bangkok"
+  },
+  {
+    "nombre": "Tayikistán",
+    "bandera": "tj.png",
+    "capital": "Dusambé"
+  },
+  {
+    "nombre": "Tokelau",
+    "bandera": "tk.png",
+    "capital": "Fakaofo"
+  },
+  {
+    "nombre": "Timor Oriental",
+    "bandera": "tl.png",
+    "capital": "Dili"
+  },
+  {
+    "nombre": "Turkmenistán",
+    "bandera": "tm.png",
+    "capital": "Asjabad"
+  },
+  {
+    "nombre": "Túnez",
+    "bandera": "tn.png",
+    "capital": "Túnez"
+  },
+  {
+    "nombre": "Tonga",
+    "bandera": "to.png",
+    "capital": "Nukualofa"
+  },
+  {
+    "nombre": "Turquía",
+    "bandera": "tr.png",
+    "capital": "Ankara"
+  },
+  {
+    "nombre": "Trinidad y Tobago",
+    "bandera": "tt.png",
+    "capital": "Puerto España"
+  },
+  {
+    "nombre": "Tuvalu",
+    "bandera": "tv.png",
+    "capital": "Funafuti"
+  },
+  {
+    "nombre": "Taiwán",
+    "bandera": "tw.png",
+    "capital": "Taipéi"
+  },
+  {
+    "nombre": "Tanzania",
+    "bandera": "tz.png",
+    "capital": "Dodoma"
+  },
+  {
+    "nombre": "Ucrania",
+    "bandera": "ua.png",
+    "capital": "Kiev"
+  },
+  {
+    "nombre": "Uganda",
+    "bandera": "ug.png",
+    "capital": "Kampala"
+  },
+  {
+    "nombre": "Islas Ultramarinas Menores de EE.UU.",
+    "bandera": "um.png",
+    "capital": "No tiene"
+  },
+  {
+    "nombre": "Estados Unidos",
+    "bandera": "us.png",
+    "capital": "Washington D. C."
+  },
+  {
+    "nombre": "Uruguay",
+    "bandera": "uy.png",
+    "capital": "Montevideo"
+  },
+  {
+    "nombre": "Uzbekistán",
+    "bandera": "uz.png",
+    "capital": "Taskent"
+  },
+  {
+    "nombre": "Ciudad del Vaticano",
+    "bandera": "va.png",
+    "capital": "Ciudad del Vaticano"
+  },
+  {
+    "nombre": "San Vicente y las Granadinas",
+    "bandera": "vc.png",
+    "capital": "Kingstown"
+  },
+  {
+    "nombre": "Venezuela",
+    "bandera": "ve.png",
+    "capital": "Caracas"
+  },
+  {
+    "nombre": "Islas Vírgenes Británicas",
+    "bandera": "vg.png",
+    "capital": "Road Town"
+  },
+  {
+    "nombre": "Islas Vírgenes de los EE.UU.",
+    "bandera": "vi.png",
+    "capital": "Charlotte Amalie"
+  },
+  {
+    "nombre": "Vietnam",
+    "bandera": "vn.png",
+    "capital": "Hanói"
+  },
+  {
+    "nombre": "Vanuatu",
+    "bandera": "vu.png",
+    "capital": "Port Vila"
+  },
+  {
+    "nombre": "Wallis y Futuna",
+    "bandera": "wf.png",
+    "capital": "Mata-Utu"
+  },
+  {
+    "nombre": "Samoa",
+    "bandera": "ws.png",
+    "capital": "Apia"
+  },
+  {
+    "nombre": "Kosovo",
+    "bandera": "xk.png",
+    "capital": "Pristina"
+  },
+  {
+    "nombre": "Yemen",
+    "bandera": "ye.png",
+    "capital": "Saná"
+  },
+  {
+    "nombre": "Mayotte",
+    "bandera": "yt.png",
+    "capital": "Mamoudzou"
+  },
+  {
+    "nombre": "Sudáfrica",
+    "bandera": "za.png",
+    "capital": "Pretoria, Ciudad del Cabo, Bloemfontein"
+  },
+  {
+    "nombre": "Zambia",
+    "bandera": "zm.png",
+    "capital": "Lusaka"
+  },
+  {
+    "nombre": "Zimbabue",
+    "bandera": "zw.png",
+    "capital": "Harare"
+  }
+]
