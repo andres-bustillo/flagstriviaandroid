@@ -11,14 +11,14 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.release>21</maven.compiler.release>
+        <maven.compiler.release>17</maven.compiler.release>
         
         <!-- 2. Definimos las versiones que antes venían del padre -->
         <javafx.version>21.0.2</javafx.version>
         <charm.version>6.2.0</charm.version>
         <attach.version>4.0.19</attach.version>
         <javafx.maven.plugin.version>0.0.8</javafx.maven.plugin.version>
-        <gluonfx.maven.plugin.version>1.0.30</gluonfx.maven.plugin.version>
+        <gluonfx.maven.plugin.version>1.0.23</gluonfx.maven.plugin.version>
         
         <!-- 3. Apuntamos a tu clase principal real -->
         <main.class>aplicacion.App</main.class>
