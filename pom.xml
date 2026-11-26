@@ -18,7 +18,7 @@
         <charm.version>6.2.0</charm.version>
         <attach.version>4.0.19</attach.version>
         <javafx.maven.plugin.version>0.0.8</javafx.maven.plugin.version>
-        <gluonfx.maven.plugin.version>1.0.29</gluonfx.maven.plugin.version>
+        <gluonfx.maven.plugin.version>1.0.30</gluonfx.maven.plugin.version>
         
         <!-- 3. Apuntamos a tu clase principal real -->
         <main.class>aplicacion.App</main.class>
