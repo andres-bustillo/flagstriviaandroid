@@ -32,6 +32,14 @@ jobs:
           mvn clean gluonfx:build -Pandroid -e
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      
+      - name: Upload Build Logs (si falla)
+        if: failure() # Solo se ejecuta si el paso anterior falló
+        uses: actions/upload-artifact@v4
+        with:
+          name: gluonfx-build-logs
+          path: target/gluonfx/aarch64-android/gvm/log/
+          if-no-files-found: warn
 
       - name: Package APK
         run: |
