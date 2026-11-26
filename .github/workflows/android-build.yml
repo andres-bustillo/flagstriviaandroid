@@ -19,6 +19,11 @@ jobs:
           distribution: 'temurin'
           cache: maven
 
+      - name: Set up Maven 3.8.8
+        uses: stCarolas/setup-maven@v5
+        with:
+          maven-version: 3.8.8
+
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4.0.4
 
@@ -37,7 +42,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       
       - name: Upload Build Logs (si falla)
-        if: failure() # Errores de compilación
+        if: failure()
         uses: actions/upload-artifact@v4
         with:
           name: gluonfx-build-logs
