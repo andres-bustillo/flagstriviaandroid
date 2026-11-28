@@ -35,11 +35,11 @@ jobs:
       
       - name: Package APK
         run: |
+          # Eliminamos ANDROID_SDK_ROOT para que solo quede ANDROID_HOME (la que usa Gluon)
+          unset ANDROID_SDK_ROOT
           mvn gluonfx:package -Pandroid
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # Esta variable es leída por Gradle automáticamente
-          ORG_GRADLE_PROJECT_androidSdk: ${{ env.ANDROID_SDK_ROOT }}
 
       - name: Upload Build Logs (si falla)
         if: always()
