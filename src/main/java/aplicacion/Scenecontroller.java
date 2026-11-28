@@ -50,6 +50,8 @@ public class Scenecontroller {
     }  
 
     public static void Menu(Stage stage){
+        buenas = 0;
+        malas = 0;
         Label etiqueta=new Label("Flags Trivia!");
         Button boton1=new Button("Comenzar");
         boton1.setOnAction(e -> Scenecontroller.Trivia1(stage));

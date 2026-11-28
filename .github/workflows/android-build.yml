@@ -33,16 +33,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       
-      - name: Crear local.properties con la ruta correcta del SDK
-        run: |
-          mkdir -p target/gluonfx/aarch64-android/gvm/android_project
-          echo "sdk.dir=$ANDROID_SDK_ROOT" > target/gluonfx/aarch64-android/gvm/android_project/local.properties
-
       - name: Package APK
         run: |
           mvn gluonfx:package -Pandroid
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Esta variable es leída por Gradle automáticamente
+          ORG_GRADLE_PROJECT_androidSdk: ${{ env.ANDROID_SDK_ROOT }}
 
       - name: Upload Build Logs (si falla)
         if: always()
