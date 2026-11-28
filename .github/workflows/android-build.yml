@@ -34,7 +34,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       
       - name: Crear local.properties con la ruta correcta del SDK
-        run: echo "sdk.dir=$ANDROID_SDK_ROOT" > target/gluonfx/aarch64-android/gvm/android_project/local.properties
+        run: |
+          mkdir -p target/gluonfx/aarch64-android/gvm/android_project
+          echo "sdk.dir=$ANDROID_SDK_ROOT" > target/gluonfx/aarch64-android/gvm/android_project/local.properties
 
       - name: Package APK
         run: |
