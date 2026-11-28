@@ -27,11 +27,8 @@ jobs:
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4.0.4
 
-      - name: Setup Gluon's GraalVM (JDK 17)
+      - name: Setup Gluon's GraalVM
         uses: gluonhq/setup-graalvm@master
-        with:
-          graalvm-version: '22.1.0.1-Final'
-          java-version: '17'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
