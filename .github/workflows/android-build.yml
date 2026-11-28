@@ -32,13 +32,13 @@ jobs:
           mvn clean gluonfx:build -Pandroid -e
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      
+      - name: Crear local.properties con la ruta correcta del SDK
+        run: echo "sdk.dir=$ANDROID_SDK_ROOT" > target/gluonfx/aarch64-android/gvm/android_project/local.properties
 
       - name: Package APK
         run: |
-          # Forzamos las variables de entorno para que Gradle use la ruta correcta
-          export ANDROID_HOME=$ANDROID_SDK_ROOT
-          export ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT
-          mvn gluonfx:package -Pandroid -Dorg.gradle.project.android.sdk=$ANDROID_SDK_ROOT
+          mvn gluonfx:package -Pandroid
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
