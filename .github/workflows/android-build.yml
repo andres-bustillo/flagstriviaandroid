@@ -33,12 +33,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Unificar rutas de Android SDK
-        run: echo "ANDROID_HOME=$ANDROID_SDK_ROOT" >> $GITHUB_ENV
-
       - name: Package APK
         run: |
-          mvn gluonfx:package -Pandroid
+          # Forzamos las variables de entorno para que Gradle use la ruta correcta
+          export ANDROID_HOME=$ANDROID_SDK_ROOT
+          export ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT
+          mvn gluonfx:package -Pandroid -Dorg.gradle.project.android.sdk=$ANDROID_SDK_ROOT
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
