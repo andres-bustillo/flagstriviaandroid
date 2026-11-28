@@ -87,6 +87,7 @@
                 <version>${gluonfx.maven.plugin.version}</version>
                 <configuration>
                     <target>${gluonfx.target}</target>
+                    <applicationId>com.iteso.flagstrivia</applicationId>
                     <attachList>
                         <list>display</list>
                         <list>lifecycle</list>
