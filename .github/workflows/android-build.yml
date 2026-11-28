@@ -34,7 +34,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       
       - name: Upload Build Logs (si falla)
-        if: failure()
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: gluonfx-build-logs
