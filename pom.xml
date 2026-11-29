@@ -87,6 +87,9 @@
                 <configuration>
                     <target>${gluonfx.target}</target>
                     <applicationId>com.iteso.flagstrivia</applicationId>
+                    <runtimeArgs>
+                        <arg>-Dmonocle.input.touchRadius=4</arg>
+                    </runtimeArgs>
                     <attachList>
                         <list>display</list>
                         <list>lifecycle</list>
