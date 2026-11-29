@@ -16,7 +16,7 @@ public class App extends Application {
         Label etiqueta=new Label("Flags Trivia!");
         Button boton1 = new Button("Comenzar");
         
-        boton1.setOnMouseReleased(e -> Scenecontroller.Trivia1(stage));
+        boton1.setOnMouseClicked(e -> Scenecontroller.Trivia1(stage));
         
         VBox raiz=new VBox(etiqueta,boton1);
         raiz.setSpacing(30);
