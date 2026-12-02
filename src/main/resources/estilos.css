@@ -2,12 +2,12 @@
     -fx-background-color: lightblue;
 }
 .label{
-    -fx-font-size:30;
+    -fx-font-size:40;
     -fx-text-fill:black;
 }
 .button{
     -fx-background-radius: 50em;
-    -fx-font-size:40px;
+    -fx-font-size:14px;
     -fx-pref-width:180px;
     
 }
