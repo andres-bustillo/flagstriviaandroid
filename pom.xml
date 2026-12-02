@@ -95,6 +95,16 @@
                         <list>lifecycle</list>
                         <list>statusbar</list>
                     </attachList>
+                    <!-- Incluir recursos dinámicos (banderas, mapas, json, css) en el ejecutable nativo -->
+                    <resourcesList>
+                        <list>.*\.png$</list>
+                        <list>.*\.json$</list>
+                        <list>.*\.css$</list>
+                    </resourcesList>
+                    <!-- Necesario para que Gson pueda leer datos.json por reflexión -->
+                    <reflectionList>
+                        <list>aplicacion.Pais</list>
+                    </reflectionList>
                     <mainClass>${main.class}</mainClass>
                 </configuration>
             </plugin>
