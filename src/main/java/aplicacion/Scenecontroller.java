@@ -9,10 +9,29 @@ import javafx.scene.image.ImageView;
 import java.util.Random;
 import javafx.scene.layout.*;
 import javafx.scene.paint.Color;
+import javafx.scene.text.TextAlignment;
 
 public class Scenecontroller {
     private static int malas=0;
     private static int buenas=0;
+
+    // Hace que las etiquetas ajusten el texto en varias líneas y se centren
+    private static void configurarWrap(Label... etiquetas) {
+        for (Label l : etiquetas) {
+            l.setWrapText(true);
+            l.setMaxWidth(Double.MAX_VALUE);
+            l.setTextAlignment(TextAlignment.CENTER);
+            l.setAlignment(Pos.CENTER);
+        }
+    }
+
+    // Hace que el texto de los botones ajuste en varias líneas y se centre
+    private static void configurarBotones(Button... botones) {
+        for (Button b : botones) {
+            b.setWrapText(true);
+            b.setTextAlignment(TextAlignment.CENTER);
+        }
+    }
 
     public static void Next(Stage stage, Pregunta q,Pais p){
         Random random=new Random();
@@ -34,6 +53,8 @@ public class Scenecontroller {
         Button boton2=p1.botones(1);
         Button boton3=p1.botones(2);
         Button boton4=p1.botones(3);
+        configurarWrap(etiqueta, etiqueta2, inc, cor);
+        configurarBotones(botonx, boton1, boton2, boton3, boton4);
         ImageView vb=p1.imagenPregunta();
         VBox raiz=p1.getRaiz(inc, cor, vb, etiqueta, etiqueta2, botonx, boton1, boton2, boton3, boton4);
         botonx.setOnAction(e -> Scenecontroller.Menu(stage));
@@ -42,6 +63,8 @@ public class Scenecontroller {
         boton3.setOnAction(e -> Next(stage,p1,p1.getOpciones().get(2)));
         boton4.setOnAction(e -> Next(stage,p1,p1.getOpciones().get(3)));
         raiz.setAlignment(Pos.CENTER);
+        raiz.setFillWidth(true);
+        raiz.setSpacing(8);
         Scene escena=new Scene(raiz,Color.MEDIUMPURPLE);
         // Ruta con '/' al inicio
         escena.getStylesheets().add(Scenecontroller.class.getResource("/estilos.css").toExternalForm());
@@ -54,9 +77,13 @@ public class Scenecontroller {
         malas = 0;
         Label etiqueta=new Label("Flags Trivia!");
         Button boton1=new Button("Comenzar");
+        configurarWrap(etiqueta);
+        configurarBotones(boton1);
         boton1.setOnAction(e -> Scenecontroller.Trivia1(stage));
         VBox raiz=new VBox(etiqueta,boton1);
         raiz.setAlignment(Pos.CENTER);
+        raiz.setFillWidth(true);
+        raiz.setSpacing(30);
         Scene escena=new Scene(raiz,Color.MEDIUMPURPLE);
         // Ruta con '/' al inicio
         escena.getStylesheets().add(Scenecontroller.class.getResource("/estilos.css").toExternalForm());
@@ -81,6 +108,8 @@ public class Scenecontroller {
         Button boton2=p1.botones(1);
         Button boton3=p1.botones(2);
         Button boton4=p1.botones(3);
+        configurarWrap(etiqueta, inc, cor);
+        configurarBotones(botonx, boton1, boton2, boton3, boton4);
         botonx.setOnAction(e -> Scenecontroller.Menu(stage));
         boton1.setOnAction(e -> Next(stage,p1,p1.getOpciones().get(0)));
         boton2.setOnAction(e -> Next(stage,p1,p1.getOpciones().get(1)));
@@ -88,6 +117,8 @@ public class Scenecontroller {
         boton4.setOnAction(e -> Next(stage,p1,p1.getOpciones().get(3)));
         VBox raiz=new VBox(inc,cor,vb,etiqueta,botonx,boton1,boton2,boton3,boton4);
         raiz.setAlignment(Pos.CENTER);
+        raiz.setFillWidth(true);
+        raiz.setSpacing(8);
         Scene escena=new Scene(raiz,Color.MEDIUMPURPLE);
         // Ruta con '/' al inicio
         escena.getStylesheets().add(Scenecontroller.class.getResource("/estilos.css").toExternalForm());

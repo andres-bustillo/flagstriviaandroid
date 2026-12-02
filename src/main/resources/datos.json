@@ -360,11 +360,6 @@
     "capital": "Stanley"
   },
   {
-    "nombre": "Micronesia",
-    "bandera": "fm.png",
-    "capital": "Palikir"
-  },
-  {
     "nombre": "Islas Feroe",
     "bandera": "fo.png",
     "capital": "Tórshavn"
@@ -383,26 +378,6 @@
     "nombre": "Reino Unido",
     "bandera": "gb.png",
     "capital": "Londres"
-  },
-  {
-    "nombre": "Inglaterra",
-    "bandera": "gb-eng.png",
-    "capital": "Londres"
-  },
-  {
-    "nombre": "Irlanda del Norte",
-    "bandera": "gb-nir.png",
-    "capital": "Belfast"
-  },
-  {
-    "nombre": "Escocia",
-    "bandera": "gb-sct.png",
-    "capital": "Edimburgo"
-  },
-  {
-    "nombre": "Gales",
-    "bandera": "gb-wls.png",
-    "capital": "Cardiff"
   },
   {
     "nombre": "Granada",
@@ -570,11 +545,6 @@
     "capital": "Roma"
   },
   {
-    "nombre": "Jersey",
-    "bandera": "je.png",
-    "capital": "Saint Helier"
-  },
-  {
     "nombre": "Jamaica",
     "bandera": "jm.png",
     "capital": "Kingston"
@@ -730,11 +700,6 @@
     "capital": "Antananarivo"
   },
   {
-    "nombre": "Islas Marshall",
-    "bandera": "mh.png",
-    "capital": "Majuro"
-  },
-  {
     "nombre": "Macedonia del Norte",
     "bandera": "mk.png",
     "capital": "Skopie"
@@ -758,11 +723,6 @@
     "nombre": "Macao",
     "bandera": "mo.png",
     "capital": "No tiene"
-  },
-  {
-    "nombre": "Islas Marianas del Norte",
-    "bandera": "mp.png",
-    "capital": "Saipán"
   },
   {
     "nombre": "Martinica",
@@ -928,11 +888,6 @@
     "nombre": "Puerto Rico",
     "bandera": "pr.png",
     "capital": "San Juan"
-  },
-  {
-    "nombre": "Palestina",
-    "bandera": "ps.png",
-    "capital": "Jerusalén Este / Ramala"
   },
   {
     "nombre": "Portugal",
@@ -1150,11 +1105,6 @@
     "capital": "Puerto España"
   },
   {
-    "nombre": "Tuvalu",
-    "bandera": "tv.png",
-    "capital": "Funafuti"
-  },
-  {
     "nombre": "Taiwán",
     "bandera": "tw.png",
     "capital": "Taipéi"
@@ -1173,11 +1123,6 @@
     "nombre": "Uganda",
     "bandera": "ug.png",
     "capital": "Kampala"
-  },
-  {
-    "nombre": "Islas Ultramarinas Menores de EE.UU.",
-    "bandera": "um.png",
-    "capital": "No tiene"
   },
   {
     "nombre": "Estados Unidos",
@@ -1238,11 +1183,6 @@
     "nombre": "Samoa",
     "bandera": "ws.png",
     "capital": "Apia"
-  },
-  {
-    "nombre": "Kosovo",
-    "bandera": "xk.png",
-    "capital": "Pristina"
   },
   {
     "nombre": "Yemen",
