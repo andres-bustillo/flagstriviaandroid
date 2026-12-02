@@ -7,6 +7,7 @@
 }
 .button{
     -fx-background-radius: 50em;
-    -fx-font-size:60;
+    -fx-font-size:40px;
+    -fx-pref-width:180px;
     
 }
