@@ -97,9 +97,9 @@
                     </attachList>
                     <!-- Incluir recursos dinámicos (banderas, mapas, json, css) en el ejecutable nativo -->
                     <resourcesList>
-                        <list>.*\.png$</list>
-                        <list>.*\.json$</list>
-                        <list>.*\.css$</list>
+                        <list>.*[.]png$</list>
+                        <list>.*[.]json$</list>
+                        <list>.*[.]css$</list>
                     </resourcesList>
                     <!-- Necesario para que Gson pueda leer datos.json por reflexión -->
                     <reflectionList>
