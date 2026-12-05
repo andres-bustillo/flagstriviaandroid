@@ -3,7 +3,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>itesoproject</groupId>
-    <artifactId>flagstriviaandroid</artifactId>
+    <artifactId>triviadebanderas</artifactId>
     <version>1.0.0-SNAPSHOT</version>
     <packaging>jar</packaging>
 
@@ -95,13 +95,12 @@
                         <list>lifecycle</list>
                         <list>statusbar</list>
                     </attachList>
-                    <!-- Incluir recursos dinámicos (banderas, mapas, json, css) en el ejecutable nativo -->
                     <resourcesList>
                         <list>.*[.]png$</list>
                         <list>.*[.]json$</list>
                         <list>.*[.]css$</list>
+                        <list>.*[.]ttf$</list>
                     </resourcesList>
-                    <!-- Necesario para que Gson pueda leer datos.json por reflexión -->
                     <reflectionList>
                         <list>aplicacion.Pais</list>
                     </reflectionList>

@@ -10,7 +10,8 @@
     -fx-wrap-text: true;
     -fx-text-alignment: center;
     -fx-alignment: center;
-    -fx-font-family: "Futura";
+    -fx-font-family: "Google Sans";
+    -fx-font-weight: bold;
 }
 
 .button {
@@ -21,6 +22,12 @@
     -fx-min-height: 56px;
     -fx-wrap-text: true;
     -fx-text-alignment: center;
-    -fx-font-family: "Futura";
+    -fx-font-family: "Google Sans";
+    -fx-font-weight: regular;
     -fx-text-fill: #c0caf5;
+}
+.button.boton-salir {
+    -fx-pref-width: 120px;
+    -fx-min-height: 36px;
+    -fx-font-size: 12px;
 }
