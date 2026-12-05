@@ -35,7 +35,7 @@ public class Scenecontroller {
 
     public static void Next(Stage stage, Pregunta q,Pais p){
         Random random=new Random();
-        int proba=random.nextInt(3);
+        int proba=random.nextInt(2);
         if (q.verificarRespuesta(p)){buenas++;}
         else{malas++;}
         

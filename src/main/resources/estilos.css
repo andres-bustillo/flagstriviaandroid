@@ -1,12 +1,12 @@
 .root {
-    -fx-background-color: #1a1b26;
+    -fx-background-color: #9aa5ce;
     -fx-padding: 16px;
     -fx-spacing: 8px;
 }
 
 .label {
     -fx-font-size: 20px;
-    -fx-text-fill: #7aa2f7;
+    -fx-text-fill: white;
     -fx-wrap-text: true;
     -fx-text-alignment: center;
     -fx-alignment: center;
@@ -24,7 +24,7 @@
     -fx-text-alignment: center;
     -fx-font-family: "Google Sans";
     -fx-font-weight: regular;
-    -fx-text-fill: #c0caf5;
+    -fx-text-fill: white;
 }
 .button.boton-salir {
     -fx-pref-width: 120px;
