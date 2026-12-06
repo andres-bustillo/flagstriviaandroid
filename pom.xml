@@ -3,38 +3,38 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>itesoproject</groupId>
-    <artifactId>triviadebanderas</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <artifactId>triviadebanderas</artifactId> <!-- Valores internos de la aplicación -->
+    <version>1.0.0</version>
     <packaging>jar</packaging>
 
-    <name>Trivia de banderas</name>
+    <name>Trivia de banderas</name> <!-- Nombre de la aplicación -->
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.release>23</maven.compiler.release>
+        <maven.compiler.release>23</maven.compiler.release> <!-- Versión del compilador de Maven -->
         
-        <javafx.version>21.0.2</javafx.version>
-        <charm.version>6.2.0</charm.version>
-        <attach.version>4.0.19</attach.version>
-        <javafx.maven.plugin.version>0.0.8</javafx.maven.plugin.version>
-        <gluonfx.maven.plugin.version>1.0.25</gluonfx.maven.plugin.version>
+        <javafx.version>21.0.2</javafx.version> <!-- Versión de java -->
+        <charm.version>6.2.0</charm.version> <!-- Versión de una librería de Gluon -->
+        <attach.version>4.0.19</attach.version> <!-- Versión de una librería de Gluon -->
+        <javafx.maven.plugin.version>0.0.8</javafx.maven.plugin.version> <!-- Versión de plugin de Gluon -->
+        <gluonfx.maven.plugin.version>1.0.25</gluonfx.maven.plugin.version> <!-- Versión de plugin de Gluon -->
         
-        <main.class>aplicacion.App</main.class>
+        <main.class>aplicacion.App</main.class> <!-- Clase principal App.java -->
     </properties>
 
     <dependencies>
-        <dependency>
+        <dependency> <!-- Base de JavaFX -->
             <groupId>org.openjfx</groupId>
             <artifactId>javafx-controls</artifactId>
             <version>${javafx.version}</version>
         </dependency>
         
-        <dependency>
+        <dependency> <!-- Gluon para la interfaz -->
             <groupId>com.gluonhq</groupId>
             <artifactId>charm-glisten</artifactId>
             <version>${charm.version}</version>
         </dependency>
-        <dependency>
+        <dependency> <!-- Gluon para los servicios -->
             <groupId>com.gluonhq.attach</groupId>
             <artifactId>display</artifactId>
             <version>${attach.version}</version>
@@ -49,14 +49,14 @@
             <artifactId>statusbar</artifactId>
             <version>${attach.version}</version>
         </dependency>
-        <dependency>
+        <dependency> <!-- Gson para leer datos.json -->
             <groupId>com.google.code.gson</groupId>
             <artifactId>gson</artifactId>
             <version>2.10.1</version>
         </dependency>
     </dependencies>
 
-    <repositories>
+    <repositories> <!-- Para que Maven busque las librerías en el repositorio propio de Gluon -->
         <repository>
             <id>Gluon</id>
             <url>https://nexus.gluonhq.com/nexus/content/repositories/releases</url>
@@ -65,13 +65,13 @@
 
     <build>
         <plugins>
-            <plugin>
+            <plugin> <!-- Compila el java a .class -->
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.11.0</version>
             </plugin>
 
-            <plugin>
+            <plugin> <!-- Permite ejecutar la aplicación en escritorio -->
                 <groupId>org.openjfx</groupId>
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>${javafx.maven.plugin.version}</version>
@@ -80,44 +80,44 @@
                 </configuration>
             </plugin>
 
-            <plugin>
+            <plugin> <!-- Gluon para android -->
                 <groupId>com.gluonhq</groupId>
                 <artifactId>gluonfx-maven-plugin</artifactId>
                 <version>${gluonfx.maven.plugin.version}</version>
                 <configuration>
-                    <target>${gluonfx.target}</target>
-                    <applicationId>com.iteso.flagstrivia</applicationId>
+                    <target>${gluonfx.target}</target> <!-- ios o android dependiendo -->
+                    <applicationId>triviadebanderas</applicationId>
                     <runtimeArgs>
-                        <arg>-Dmonocle.input.touchRadius=4</arg>
+                        <arg>-Dmonocle.input.touchRadius=4</arg> <!-- Pasa la propiedad del touch a Gluon -->
                     </runtimeArgs>
-                    <attachList>
+                    <attachList> <!-- Servicios que se incluirán en el .apk -->
                         <list>display</list>
                         <list>lifecycle</list>
                         <list>statusbar</list>
                     </attachList>
-                    <resourcesList>
+                    <resourcesList> <!-- Esto le dice a Gluon que al compilar la app incluya las imagenes, el json, el css y las fuentes en la aplicación -->
                         <list>.*[.]png$</list>
                         <list>.*[.]json$</list>
                         <list>.*[.]css$</list>
                         <list>.*[.]ttf$</list>
                     </resourcesList>
-                    <reflectionList>
+                    <reflectionList> <!-- Le dice a Gluon que Pais utiliza datos extra incluídos -->
                         <list>aplicacion.Pais</list>
                     </reflectionList>
-                    <mainClass>${main.class}</mainClass>
+                    <mainClass>${main.class}</mainClass> <!-- La clase main -->
                 </configuration>
             </plugin>
         </plugins>
     </build>
 
     <profiles>
-        <profile>
+        <profile> <!-- Si se quiere compilar a iOS -->
             <id>ios</id>
             <properties>
                 <gluonfx.target>ios</gluonfx.target>
             </properties>
         </profile>
-        <profile>
+        <profile> <!-- Si se quiere compilar para Android -->
             <id>android</id>
             <properties>
                 <gluonfx.target>android</gluonfx.target>

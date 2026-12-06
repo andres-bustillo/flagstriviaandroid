@@ -1,32 +1,32 @@
 .root {
-    -fx-background-color: #9aa5ce;
-    -fx-padding: 16px;
-    -fx-spacing: 8px;
+    -fx-background-color: #9aa5ce; /* Color del fondo */
+    -fx-padding: 16px; /* Padding */
+    -fx-spacing: 8px; /* Espaciado */
 }
 
 .label {
-    -fx-font-size: 20px;
-    -fx-text-fill: white;
-    -fx-wrap-text: true;
-    -fx-text-alignment: center;
-    -fx-alignment: center;
-    -fx-font-family: "Google Sans";
-    -fx-font-weight: bold;
+    -fx-font-size: 20px; /* Tamaño de la fuente */
+    -fx-text-fill: white; /* Color del texto */
+    -fx-wrap-text: true; /* Para que no se salga de pantalla */
+    -fx-text-alignment: center; /* Alineación */
+    -fx-alignment: center; /* Alineación de las label */
+    -fx-font-family: "Google Sans"; /* Fuente del texto */
+    -fx-font-weight: bold; /* Si se utiliza bold o no */
 }
 
 .button {
-    -fx-background-radius: 50em;
-    -fx-background-color: #565f89;
-    -fx-font-size: 14px;
-    -fx-pref-width: 300px;
-    -fx-min-height: 56px;
-    -fx-wrap-text: true;
-    -fx-text-alignment: center;
-    -fx-font-family: "Google Sans";
-    -fx-font-weight: regular;
-    -fx-text-fill: white;
+    -fx-background-radius: 50em; /* Radio de las esquinas de los botones */
+    -fx-background-color: #565f89; /* Color del botón */
+    -fx-font-size: 14px; /* Tamaño de la fuente dentro del botón */
+    -fx-pref-width: 300px; /* Ancho del botón */
+    -fx-min-height: 60px; /* Largo del botón */
+    -fx-wrap-text: true; /* Para que no se salga de pantalla */
+    -fx-text-alignment: center; /* Alineación */
+    -fx-font-family: "Google Sans"; /* Fuente del texto */
+    -fx-font-weight: normal; /* Si se utiliza bold o no */
+    -fx-text-fill: white; /* Color del texto */
 }
-.button.boton-salir {
+.button.boton-salir { /* Para hacere el botón de salir más pequeño */
     -fx-pref-width: 120px;
     -fx-min-height: 36px;
     -fx-font-size: 12px;

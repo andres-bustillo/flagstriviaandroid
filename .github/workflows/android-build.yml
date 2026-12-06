@@ -1,39 +1,39 @@
-name: Build Android APK
+name: Build Android APK # Un Github Action para poder compilar el código desde cualquier computadora
 
 on:
-  push:
+  push: # Cada vez que se hace un push a main, automáticamente empieza a compilar la aplicación
     branches: [ "main" ]
   workflow_dispatch:
 
 jobs:
   build-android:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latest # La máquina virtual que utiliza
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Set up JDK 23
+      - name: Set up JDK 23 # Obtiene Java
         uses: actions/setup-java@v4
         with:
           java-version: '23'
           distribution: 'temurin'
           cache: maven
 
-      - name: Setup Android SDK
+      - name: Setup Android SDK # Obtiene lo necesario para compilar a Android
         uses: android-actions/setup-android@v4.0.4
 
-      - name: Setup Gluon's GraalVM
+      - name: Setup Gluon's GraalVM # Obtiene Gluon
         uses: gluonhq/setup-graalvm@master
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Build with Maven (GluonFX)
+      - name: Build with Maven (GluonFX) # Hace el build de Maven
         run: |
           mvn clean gluonfx:build -Pandroid -e
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       
-      - name: Package APK
+      - name: Package APK # Enpaqueta el .apk
         run: |
           # Eliminamos ANDROID_SDK_ROOT para que solo quede ANDROID_HOME (la que usa Gluon)
           unset ANDROID_SDK_ROOT
@@ -41,7 +41,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Upload Build Logs (si falla)
+      - name: Upload Build Logs (si falla) # En caso de error, sube los logs para debuguéo
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -49,7 +49,7 @@ jobs:
           path: target/gluonfx/log/
           if-no-files-found: warn
 
-      - name: Upload APK Artifact
+      - name: Upload APK Artifact # Sube el .apk a Artifacts en Github Actions
         uses: actions/upload-artifact@v4
         with:
           name: TriviaBanderas-APK
