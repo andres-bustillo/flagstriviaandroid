@@ -99,7 +99,6 @@
                         <list>.*[.]png$</list>
                         <list>.*[.]json$</list>
                         <list>.*[.]css$</list>
-                        <list>.*[.]ttf$</list>
                     </resourcesList>
                     <reflectionList> <!-- Le dice a Gluon que Pais utiliza datos extra incluídos -->
                         <list>aplicacion.Pais</list>

@@ -30,7 +30,6 @@ public class App extends Application {
         stage.getIcons().add(icon);
         
         stage.setTitle("¡Trivia de países!");
-        stage.setTitle("¡Trivia de países!");
         String plataforma = System.getProperty("javafx.platform", ""); // Busca la plataforma en la que trabajamos
         System.err.println("Plataforma: " + plataforma); // Si hay algo que ocurre
         boolean movil = plataforma.equals("android") || plataforma.equals("ios"); // Si es en móvil
