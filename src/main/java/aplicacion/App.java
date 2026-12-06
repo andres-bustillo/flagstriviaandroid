@@ -6,8 +6,10 @@ import javafx.scene.control.Label;
 import javafx.scene.image.Image;
 import javafx.scene.layout.VBox;
 import javafx.scene.text.Font;
+import javafx.stage.Screen;
 import javafx.stage.Stage;
 import javafx.geometry.Pos;
+import javafx.geometry.Rectangle2D;
 
 public class App extends Application {
 
@@ -17,10 +19,10 @@ public class App extends Application {
         Label etiqueta=new Label("Flags Trivia!");
         Button boton1 = new Button("Comenzar");
 
-        java.net.URL urlBold = App.class.getResource("/fuentes/GoogleSans-Bold.ttf");
-        java.net.URL urlRegular = App.class.getResource("/fuentes/GoogleSans-Regular.ttf");
-        System.err.println("URL bold: " + urlBold);
-        System.err.println("URL regular: " + urlRegular);
+        java.net.URL urlBold = App.class.getResource("/fuentes/GoogleSans-Bold.ttf"); //ESTO NO SIRVE AHORITA
+        java.net.URL urlRegular = App.class.getResource("/fuentes/GoogleSans-Regular.ttf"); //ESTO NO SIRVE AHORITA
+        System.err.println("URL bold: " + urlBold); //ESTO NO SIRVE AHORITA
+        System.err.println("URL regular: " + urlRegular); //ESTO NO SIRVE AHORITA
 
         Font bold = (urlBold == null) ? null : Font.loadFont(urlBold.toExternalForm(), 12);
         Font regular = (urlRegular == null) ? null : Font.loadFont(urlRegular.toExternalForm(), 12);
@@ -39,9 +41,22 @@ public class App extends Application {
         stage.getIcons().add(icon);
         
         stage.setTitle("¡Trivia de países!");
-        stage.setWidth(600);
-        stage.setHeight(1000);
-        stage.setResizable(false);
+        stage.setTitle("¡Trivia de países!");
+        String plataforma = System.getProperty("javafx.platform", ""); // Busca la plataforma en la que trabajamos
+        System.err.println("Plataforma: " + plataforma); // Si hay algo que ocurre
+        boolean movil = plataforma.equals("android") || plataforma.equals("ios"); // Si es en móvil
+
+        if (movil) { // Si es en móvil obtiene los tamaños máximos de la pantalla
+            Rectangle2D b = Screen.getPrimary().getVisualBounds(); // Rectángulo con los bounds
+            stage.setX(b.getMinX());
+            stage.setY(b.getMinY());
+            stage.setWidth(b.getWidth());
+            stage.setHeight(b.getHeight()); // Los tamaños
+        } else { // Si es en computadora le ponemos un tamaño específico
+            stage.setWidth(600);
+            stage.setHeight(1000);
+            stage.setResizable(false);
+        }
         stage.setScene(escena); // Carga la interfaz
         
         stage.show();
