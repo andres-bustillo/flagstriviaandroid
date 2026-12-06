@@ -10,7 +10,6 @@
     -fx-wrap-text: true; /* Para que no se salga de pantalla */
     -fx-text-alignment: center; /* Alineación */
     -fx-alignment: center; /* Alineación de las label */
-    -fx-font-family: "Google Sans"; /* Fuente del texto */
     -fx-font-weight: bold; /* Si se utiliza bold o no */
 }
 
@@ -22,7 +21,6 @@
     -fx-min-height: 60px; /* Largo del botón */
     -fx-wrap-text: true; /* Para que no se salga de pantalla */
     -fx-text-alignment: center; /* Alineación */
-    -fx-font-family: "Google Sans"; /* Fuente del texto */
     -fx-font-weight: normal; /* Si se utiliza bold o no */
     -fx-text-fill: white; /* Color del texto */
 }
